@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace HostelHand.Modelos
+{
+        public class Mesa
+        {
+            public int Id { get; set; }
+            public int NumeroMesa { get; set; }
+            public string Estado { get; set; } // Libre | Ocupada | Reservada
+        }
+}
