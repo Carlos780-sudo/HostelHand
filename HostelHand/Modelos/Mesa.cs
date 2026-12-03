@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace HostelHand.Modelos
 {
+    //clase para demuestra en el repositorio de git
         public class Mesa
         {
             public int Id { get; set; }

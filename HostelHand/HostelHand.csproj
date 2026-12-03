@@ -105,8 +105,10 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Modelos\Mesa.cs" />
+    <Compile Include="Modelos\Rol.cs" />
     <Compile Include="Modelos\SesionActual.cs" />
     <Compile Include="Modelos\Usuario.cs" />
+    <Compile Include="Negocio\UsuarioService.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Formularios\FrmLogin.resx">

@@ -98,10 +98,10 @@ namespace HostelHand.Datos
             using (MySqlConnection conn = ConexionDB.ObtenerConexion())
             {
                 conn.Open();
-                using (MySqlCommand cmd = new MySqlCommand (quey, conn))
+                using (MySqlCommand cmd = new MySqlCommand (query, conn))
                 {
                     cmd.Parameters.AddWithValue("@username", username);
-                    cmd.Parameters.AddWithValue("@id", excluirIdUsuario);
+                    cmd.Parameters.AddWithValue("@id", ExcluirIdUsuario);
                     return Convert.ToInt32(cmd.ExecuteScalar()) > 0;
                 }
             }
