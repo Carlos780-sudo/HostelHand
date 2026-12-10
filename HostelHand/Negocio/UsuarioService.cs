@@ -60,7 +60,7 @@ namespace HostelHand.Negocio
                 throw new InvalidOperationException("Otro empleado ya usa ese nombre de usuario");
 
             //eviatr que el admin se ejecute a si mismo
-            if(SesionActual.UsuarioLogueado !=null &&)
+            if(SesionActual.UsuarioLogueado !=null &&
                 SesionActual.UsuarioLogueado.IdUsuario == usuario.IdUsuario && !usuario.Activo)
             {
                 throw new InvalidOperationException("No puedes desactivar tu propio usuario tontito");
