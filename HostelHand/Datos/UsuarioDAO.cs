@@ -36,7 +36,7 @@ namespace HostelHand.Datos
                         if (reader.Read())
                         {
                             usuarioEncontrado = MapearUsuario(reader);
-                                
+
                         }
                     }
 
@@ -44,7 +44,7 @@ namespace HostelHand.Datos
             }
             return usuarioEncontrado;
         }
-       public List<Usuario> ObtenerTodos()
+        public List<Usuario> ObtenerTodos()
         {
             List<Usuario> lista = new List<Usuario>();
             String query = @"SELECT u.ID_Usuario, u.Nombre, u.Apellido, u.Username,
@@ -56,17 +56,17 @@ namespace HostelHand.Datos
             using (MySqlConnection conn = ConexionDB.ObtenerConexion())
             {
                 conn.Open();
-                using(MySqlCommand cmd = new MySqlCommand(query, conn))
+                using (MySqlCommand cmd = new MySqlCommand(query, conn))
                 using (MySqlDataReader reader = cmd.ExecuteReader())
                 {
-                    while (reader.Read()) 
+                    while (reader.Read())
                     {
                         lista.Add(MapearUsuario(reader));
                     }
-                }   
+                }
             }
             return lista;
-    }
+        }
         public List<Rol> ObtenerRoles()
         {
             List<Rol> roles = new List<Rol>();
@@ -98,7 +98,7 @@ namespace HostelHand.Datos
             using (MySqlConnection conn = ConexionDB.ObtenerConexion())
             {
                 conn.Open();
-                using (MySqlCommand cmd = new MySqlCommand (query, conn))
+                using (MySqlCommand cmd = new MySqlCommand(query, conn))
                 {
                     cmd.Parameters.AddWithValue("@username", username);
                     cmd.Parameters.AddWithValue("@id", ExcluirIdUsuario);
@@ -112,7 +112,7 @@ namespace HostelHand.Datos
                              VALUES (@nombre, @apellido, @username, @hash, @rolId, @fechaIngreso, @activo);";
 
             using (MySqlConnection conn = ConexionDB.ObtenerConexion())
-            {  
+            {
                 conn.Open();
                 using (MySqlCommand cmd = new MySqlCommand(query, conn))
                 {
@@ -213,3 +213,5 @@ namespace HostelHand.Datos
                 return sb.ToString();
             }
         }
+    }
+}
